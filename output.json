@@ -1,0 +1,24 @@
+[
+ {
+  "email": "kirithika10492@gmail.com",
+  "subject": "Welcome to the Etlmurugan Program!",
+  "body": "Dear Kavitha,\n\nWe are thrilled to welcome you to the Etlmurugan program! Your journey with us is just beginning, and we can\u2019t wait to see all that you will accomplish.\n\nAs part of this program, you will have access to various resources and support to help you succeed. Please keep an eye on your inbox for upcoming events and important information related to your studies.\n\nIf you have any questions or need assistance, feel free to reach out to us at any time.\n\nWelcome aboard!\n\nBest regards,\n\nThe Etlmurugan Team",
+  "has_enough_details": true,
+  "source_record": {
+   "name": "Kavitha",
+   "email": "kirithika10492@gmail.com",
+   "program": "Etlmurugan"
+  }
+ },
+ {
+  "email": "",
+  "subject": "",
+  "body": "",
+  "has_enough_details": false,
+  "source_record": {
+   "name": "Arun",
+   "email": "",
+   "program": "Etlmurugan"
+  }
+ }
+]
